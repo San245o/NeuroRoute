@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime & uploads
+runtime/*.sqlite
+runtime/*.sqlite-*
+runtime/*.db
+runtime/logs/
+runtime/uploads/
+
+# Model caches & large weights
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+artifacts/models/

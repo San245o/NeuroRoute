@@ -1,0 +1,87 @@
+{
+  "id": "laya-heads-v1",
+  "backend": "vega",
+  "checkpoint": "nandakishorm/vega-U",
+  "questions_hash": "5f41714ea5f8f8cd7b92fa3ae853f66ac2e4cb6c6daf8e071c5303d3b1499149",
+  "training_dataset_hash": "79f0b34c819a7acf7a1e943f9037f9d64fd130a67a0c85369c52a238405dd588",
+  "calibration_dataset_hash": "a46baa893dd82f7f437fd4aba6c03863bcba1d3cf2884239983c0f4f5bdf9ce3",
+  "validation_dataset_hash": null,
+  "provider_configuration_hash": null,
+  "random_seed": 42,
+  "metrics": {
+    "fit_report": {
+      "heads": {
+        "model_role": {
+          "fitted": false,
+          "examples": 23,
+          "reason": "every example carries the same label ('fast'); there is nothing to distinguish"
+        },
+        "retrieval": {
+          "fitted": true,
+          "examples": 23,
+          "cv_accuracy": 0.9565217391304348,
+          "engine_accuracy": 0.43478260869565216,
+          "chance": 0.333,
+          "at_or_below_chance": false,
+          "used_by_auto": true
+        },
+        "calculator": {
+          "fitted": false,
+          "examples": 23,
+          "reason": "every example carries the same label ('skip'); there is nothing to distinguish"
+        }
+      },
+      "n_rows": 23,
+      "n_fit": 23,
+      "n_calibrate": 11,
+      "serving": [
+        "retrieval"
+      ],
+      "kept": [
+        "retrieval"
+      ],
+      "calibration": {
+        "questions": {
+          "model_role": {
+            "temperature": 0.6536,
+            "qhat": 0.635637,
+            "ece_before": 0.0921,
+            "ece_after": 0.1851,
+            "examples": 11
+          },
+          "retrieval": {
+            "temperature": 3.2237,
+            "qhat": 0.80927,
+            "ece_before": 0.349,
+            "ece_after": 0.1646,
+            "examples": 11
+          },
+          "calculator": {
+            "temperature": 20.0,
+            "qhat": 0.551868,
+            "ece_before": 0.7725,
+            "ece_after": 0.3589,
+            "examples": 11
+          }
+        },
+        "target_precision": 0.95,
+        "alpha": 0.1,
+        "n_rows": 11,
+        "band": {
+          "model_role": null,
+          "retrieval": null,
+          "calculator": null
+        },
+        "band_unreachable": [
+          "calculator",
+          "model_role",
+          "retrieval"
+        ]
+      }
+    },
+    "reload_verified": true
+  },
+  "promotion_decision": "candidate",
+  "promotion_reason": null,
+  "created_at": "2026-12-02T09:35:42.018377+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "source": "data/development/pilot_tasks.jsonl",
+  "source_sha256": "0517e133dd9f1f0fef6dd085003a1148835211aea4d3f9466ff7ae555a51d679",
+  "seed": 42,
+  "total_tasks": 50,
+  "splits": {
+    "training": {
+      "count": 24,
+      "groups": [
+        "grp-calc-split",
+        "grp-direct-classify",
+        "grp-direct-json",
+        "grp-doccalc-hardware",
+        "grp-doccalc-hwcaps",
+        "grp-doccalc-late",
+        "grp-doccalc-meals",
+        "grp-doccalc-sla",
+        "grp-rag-leave",
+        "grp-rag-lodging",
+        "grp-synth-approve",
+        "grp-synth-trip"
+      ],
+      "sha256": "89f2eff9b0471a986a0dffd1663ee57ae7c9ac4b919b272be23ebc60a518bc0c",
+      "path": "data/training/tasks.jsonl"
+    },
+    "calibration": {
+      "count": 11,
+      "groups": [
+        "grp-abstain-equity",
+        "grp-abstain-reloc",
+        "grp-doccalc-leave",
+        "grp-doccalc-lodging",
+        "grp-rag-approvals",
+        "grp-synth-hyd"
+      ],
+      "sha256": "8109eca21ba682df82860c08be0a8f9822d6e59734a75b7d9e65607e73a85c40",
+      "path": "data/calibration/tasks.jsonl"
+    },
+    "validation": {
+      "count": 7,
+      "groups": [
+        "grp-calc-discount",
+        "grp-direct-extract",
+        "grp-rag-sla",
+        "grp-synth-probation"
+      ],
+      "sha256": "8d33401e673ce16f976924a3f37c9ce6189929b5019b69adc5cd1ca492128ded",
+      "path": "data/validation/tasks.jsonl"
+    },
+    "test": {
+      "count": 8,
+      "groups": [
+        "grp-abstain-dental",
+        "grp-calc-basic",
+        "grp-direct-fmt",
+        "grp-rag-meals"
+      ],
+      "sha256": "9d714fb08e31c535669e5b154e429ae6fde396e89af0d89164e9c093a85df236",
+      "path": "data/test/tasks.jsonl"
+    }
+  }
+}

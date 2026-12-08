@@ -1,0 +1,256 @@
+{
+  "alpha": 0.1,
+  "band": {
+    "default": null,
+    "questions": {
+      "calculator": {
+        "confidence": 0.95,
+        "examples": 11,
+        "reachable": false,
+        "source": "fitted",
+        "target_precision": 0.95,
+        "threshold": 0.551869
+      },
+      "model_role": {
+        "confidence": 0.95,
+        "examples": 11,
+        "reachable": false,
+        "source": "fitted",
+        "target_precision": 0.95,
+        "threshold": 0.702598
+      },
+      "retrieval": {
+        "confidence": 0.95,
+        "examples": 11,
+        "reachable": false,
+        "source": "fitted",
+        "target_precision": 0.95,
+        "threshold": 0.75158
+      }
+    },
+    "report": {
+      "note": "thresholds chosen on these examples; held_out in the report is the same rule scored on rows it did not choose on",
+      "targeted": {
+        "confidence": 0.95,
+        "max_review_rate": 1.0,
+        "target_precision": 0.95
+      }
+    }
+  },
+  "checksum": "4f75af566f8b50e94ae74ff6abb9c1678e86918b95afeadad38717a396045947",
+  "provenance": {
+    "engine_sha256": "78f96be7c6a06abb873e573fcf9e43ef467010a30c72cd6cac32538cd7078db8",
+    "fitted_at": "2026-12-02T09:35:36+00:00",
+    "max_len": 73728,
+    "reader": "Qwen3.5-0.8B",
+    "readout": "auto",
+    "vegaml": "0.20.5"
+  },
+  "questions": {
+    "calculator": {
+      "examples": 11,
+      "labels": [
+        "use",
+        "skip"
+      ],
+      "qhat": 0.551868,
+      "temperature": 20.0,
+      "type": "choice"
+    },
+    "model_role": {
+      "examples": 11,
+      "labels": [
+        "fast",
+        "strong"
+      ],
+      "qhat": 0.635637,
+      "temperature": 0.6536,
+      "type": "choice"
+    },
+    "retrieval": {
+      "examples": 11,
+      "labels": [
+        "none",
+        "single",
+        "iterative"
+      ],
+      "qhat": 0.80927,
+      "temperature": 3.2237,
+      "type": "choice"
+    }
+  },
+  "reference": {
+    "calculator": {
+      "abstention_reachable": false,
+      "accuracy": 0.181818,
+      "label_mix": {
+        "skip": 0.818182,
+        "use": 0.181818
+      },
+      "mean_confidence": 0.540761,
+      "n": 11,
+      "predicted_mix": {
+        "skip": 0.0,
+        "use": 1.0
+      },
+      "review_rate": 1.0,
+      "unbound_rate": 0.363636
+    },
+    "model_role": {
+      "abstention_reachable": false,
+      "accuracy": 0.636364,
+      "label_mix": {
+        "fast": 1.0,
+        "strong": 0.0
+      },
+      "mean_confidence": 0.566809,
+      "n": 11,
+      "predicted_mix": {
+        "fast": 0.636364,
+        "strong": 0.363636
+      },
+      "review_rate": 1.0,
+      "unbound_rate": 0.454545
+    },
+    "retrieval": {
+      "abstention_reachable": false,
+      "accuracy": 0.636364,
+      "label_mix": {
+        "iterative": 0.0,
+        "none": 0.363636,
+        "single": 0.636364
+      },
+      "mean_confidence": 0.719061,
+      "n": 11,
+      "predicted_mix": {
+        "iterative": 0.0,
+        "none": 0.0,
+        "single": 1.0
+      },
+      "review_rate": 1.0
+    }
+  },
+  "report": {
+    "calculator": {
+      "band": {
+        "best_achievable": {
+          "n": 11,
+          "n_auto": 10,
+          "precision": 0.2,
+          "precision_lb": 0.0686,
+          "review_rate": 0.0909,
+          "threshold": 0.530593
+        },
+        "confidence": 0.95,
+        "held_out": {
+          "folds": 5,
+          "n": 11,
+          "n_auto": 1,
+          "precision": 0.0,
+          "review_rate": 0.9091,
+          "threshold_mean": 0.5514,
+          "threshold_spread": 0.0021
+        },
+        "n": 11,
+        "n_auto": 0,
+        "precision": null,
+        "precision_lb": 0.0,
+        "reachable": false,
+        "reason": "no confidence line holds precision 0.950 at 95% confidence on 11 examples, the best being 0.069 at a 9% review rate; every answer goes to review until the target is lowered or more examples are labelled",
+        "review_rate": 1.0,
+        "target_precision": 0.95,
+        "threshold": 0.551869
+      },
+      "calibrated": true,
+      "ece_after": 0.3589,
+      "ece_before": 0.7725,
+      "examples": 11,
+      "note": "ECE measured on the fitting examples themselves",
+      "qhat": 0.551868,
+      "readout": "auto",
+      "served_by": "engine",
+      "temperature": 20.0
+    },
+    "model_role": {
+      "band": {
+        "best_achievable": {
+          "n": 11,
+          "n_auto": 11,
+          "precision": 0.6364,
+          "precision_lb": 0.394,
+          "review_rate": 0.0,
+          "threshold": 0.0
+        },
+        "confidence": 0.95,
+        "held_out": {
+          "folds": 5,
+          "n": 11,
+          "n_auto": 2,
+          "precision": 0.5,
+          "review_rate": 0.8182,
+          "threshold_mean": 0.6776,
+          "threshold_spread": 0.1252
+        },
+        "n": 11,
+        "n_auto": 0,
+        "precision": null,
+        "precision_lb": 0.0,
+        "reachable": false,
+        "reason": "no confidence line holds precision 0.950 at 95% confidence on 11 examples, the best being 0.394 at a 0% review rate; every answer goes to review until the target is lowered or more examples are labelled",
+        "review_rate": 1.0,
+        "target_precision": 0.95,
+        "threshold": 0.702598
+      },
+      "calibrated": true,
+      "ece_after": 0.1851,
+      "ece_before": 0.0921,
+      "examples": 11,
+      "note": "ECE measured on the fitting examples themselves",
+      "qhat": 0.635637,
+      "readout": "auto",
+      "served_by": "engine",
+      "temperature": 0.6536
+    },
+    "retrieval": {
+      "band": {
+        "best_achievable": {
+          "n": 11,
+          "n_auto": 10,
+          "precision": 0.7,
+          "precision_lb": 0.4417,
+          "review_rate": 0.0909,
+          "threshold": 0.695146
+        },
+        "confidence": 0.95,
+        "held_out": {
+          "folds": 5,
+          "n": 11,
+          "n_auto": 1,
+          "precision": 1.0,
+          "review_rate": 0.9091,
+          "threshold_mean": 0.7494,
+          "threshold_spread": 0.0111
+        },
+        "n": 11,
+        "n_auto": 0,
+        "precision": null,
+        "precision_lb": 0.0,
+        "reachable": false,
+        "reason": "no confidence line holds precision 0.950 at 95% confidence on 11 examples, the best being 0.442 at a 9% review rate; every answer goes to review until the target is lowered or more examples are labelled",
+        "review_rate": 1.0,
+        "target_precision": 0.95,
+        "threshold": 0.75158
+      },
+      "calibrated": true,
+      "ece_after": 0.1646,
+      "ece_before": 0.349,
+      "examples": 11,
+      "note": "ECE measured on the fitting examples themselves",
+      "qhat": 0.80927,
+      "readout": "auto",
+      "served_by": "ttt",
+      "temperature": 3.2237
+    }
+  },
+  "version": "4f75af566f8b"
+}

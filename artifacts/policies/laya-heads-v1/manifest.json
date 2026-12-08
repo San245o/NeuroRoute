@@ -1,0 +1,9 @@
+{
+  "engine_sha256": "78f96be7c6a06abb873e573fcf9e43ef467010a30c72cd6cac32538cd7078db8",
+  "files": {
+    "calibration.json": "e6be1c4f80c5c7ef54c226db86ebd097f8d5d9b82878ae60e1a506937dd3835c",
+    "heads.npz": "78ccc89344d0f9fdcb833c232db5f61d36dfa441972505220c8c289bc512b9c9"
+  },
+  "format": "laya-policy/1",
+  "model": "nandakishorm/vega-U"
+}
